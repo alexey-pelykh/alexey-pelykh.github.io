@@ -341,7 +341,7 @@ export default function HomePage() {
         <div className="mt-2 print:mt-1 flex flex-col md:flex-row print:flex-row w-full gap-2 md:gap-0 print:gap-0">
           <div className="w-full md:w-1/3 print:w-2/5">
             <h3 className="text-base print:text-sm font-semibold">Software Architect</h3>
-            <p className="text-sm print:text-xs">Contract via Toptal (2025 &ndash; Present)</p>
+            <p className="text-sm print:text-xs">Contract (2025 &ndash; Present)</p>
             <p className="text-sm text-gray-500 dark:text-gray-400 print:hidden">Remote</p>
           </div>
           <div className="w-full md:w-2/3 print:w-3/5 print:text-sm">
@@ -361,7 +361,7 @@ export default function HomePage() {
         <div className="mt-4 md:mt-2 print:mt-1 flex flex-col md:flex-row print:flex-row w-full gap-2 md:gap-0 print:gap-0">
           <div className="w-full md:w-1/3 print:w-2/5">
             <h3 className="text-base print:text-sm font-semibold">Senior Full-Stack Software Engineer</h3>
-            <p className="text-sm print:text-xs">Yahoo!, contract via Toptal (Jan 2019 &ndash; Dec 2023)</p>
+            <p className="text-sm print:text-xs">Yahoo!, contract (Jan 2019 &ndash; Dec 2023)</p>
             <p className="text-sm text-gray-500 dark:text-gray-400 print:hidden">Los Angeles, CA (remote from Europe)</p>
           </div>
           <div className="w-full md:w-2/3 print:w-3/5 print:text-sm">
