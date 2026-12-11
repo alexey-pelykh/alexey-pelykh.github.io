@@ -90,7 +90,7 @@ export default function HomePage() {
               </a>
             </div>
             <div>
-              <a href="https://www.toptal.com/developers/resume/alexey-pelykh" target="_blank">
+              <a href="https://www.toptal.com/developers/resume/alexey-pelykh#7N4jnq" target="_blank">
                 <Image
                   alt="Toptal"
                   className="rounded-md"
@@ -188,7 +188,7 @@ export default function HomePage() {
                 src={linkedinBadge}
               />
             </a>
-            <a href="https://www.toptal.com/developers/resume/alexey-pelykh" target="_blank" className="min-h-[44px] flex items-center">
+            <a href="https://www.toptal.com/developers/resume/alexey-pelykh#7N4jnq" target="_blank" className="min-h-[44px] flex items-center">
               <Image
                 alt="Toptal"
                 className="rounded-md"
